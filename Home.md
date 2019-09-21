@@ -1,1 +1,1 @@
-Welcome to the doddle-model wiki! Head over to https://picnicml.github.io to learn more about the project. If you are interested in the roadmap, it's available [here](https://github.com/picnicml/doddle-model/wiki/Roadmap).
+Welcome to the `doddle-model` wiki! Head over to https://picnicml.github.io to learn more about the project.
